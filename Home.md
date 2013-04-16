@@ -12,10 +12,64 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 Make your view dependent on any CSS/JavaScript file:
 
-```razor
+```aspx-cs
 @Html.RequiresCss("~/Css/ColorScheme.css")
 ```
 
+```aspx-cs
+@Html.RequiresJs("~/Js/jquery.js")
+```
+
+Make your view dependent on an entire CSS/JavaScript folder:
+
+```aspx-cs
+@Html.RequiresCssFolder("~/Css/Widgets/")
+```
+
+```aspx-cs
+@Html.RequiresJsFolder("~/Js/Controls/")
+```
+
+Support for chaining calls to any CDF HtmlHelper method
+
+```aspx-cs
+@Html.RequiresJs("~/Js/jquery.js")
+	 .RequiresJs("~/Js/jquery.validation.js")
+	 .RequiresJs("~/Js/myLib.js")
+```
+
 ## Webforms
+
+Make your page/control dependent on any CSS/JavaScript file:
+
+```aspx-cs
+<CD:CssInclude runat="server" FilePath="~/CSS/ColorScheme.css" /> 
+```
+
+```aspx-cs
+<CD:JsInclude runat="server" FilePath="~/Js/jquery.js" />
+```
+
+Make your page/control dependent on an entire CSS/JavaScript folder:
+
+```aspx-cs
+<CD:CssFolderInclude runat="server" FolderVirtualPath="~/Css/Widgets/" /> 
+```
+
+```aspx-cs
+<CD:JsFolderInclude runat="server" FolderVirtualPath="~/Js/Controls/" />
+```
+
+Make your composite controls dependent on any CSS/JavaScript file:
+
+```c#
+[ClientDependency(ClientDependencyType.Css, "~/Css/CustomControl.css")] 
+public class MyControl : Control { ... }
+```
+
+```c#
+[ClientDependency(ClientDependencyType.JavaScript, "~/Js/MyControl.js")] 
+public class MyControl : Control { ... }
+```
 
 ## Pre-defined bundles
