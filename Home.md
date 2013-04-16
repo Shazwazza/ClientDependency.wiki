@@ -3,6 +3,7 @@
 #### Table of contents
 
 [Quick Start](#quick-start)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Debugging](#debugging)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundles](#pre-defined-bundles)<br/>
