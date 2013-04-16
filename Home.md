@@ -6,6 +6,7 @@
 	* [Pre-defined bundle](#pre-defined-bundles)
 * [Path Aliases](Paths)
 
+<a name="quick-start"/>
 # Quick start
 
 To get started quickly, install CDF via Nuget. If you are using MVC be sure to install the MVC package as well.
