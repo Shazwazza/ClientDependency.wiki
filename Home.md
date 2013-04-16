@@ -12,9 +12,9 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 Make your view dependent on any CSS/JavaScript file:
 
-'''razor
+```razor
 @Html.RequiresCss("~/Css/ColorScheme.css")
-'''
+```
 
 ## Webforms
 
