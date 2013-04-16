@@ -10,7 +10,7 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 ## MVC
 
-Make your view dependent on any CSS/JavaScript file:
+##### Make your view dependent on any CSS/JavaScript file
 
 ```aspx-cs
 @Html.RequiresCss("~/Css/ColorScheme.css")
@@ -20,7 +20,7 @@ Make your view dependent on any CSS/JavaScript file:
 @Html.RequiresJs("~/Js/jquery.js")
 ```
 
-Make your view dependent on an entire CSS/JavaScript folder:
+##### Make your view dependent on an entire CSS/JavaScript folder
 
 ```aspx-cs
 @Html.RequiresCssFolder("~/Css/Widgets/")
@@ -30,7 +30,7 @@ Make your view dependent on an entire CSS/JavaScript folder:
 @Html.RequiresJsFolder("~/Js/Controls/")
 ```
 
-Support for chaining calls to any CDF HtmlHelper method
+##### Support for chaining calls to any CDF HtmlHelper method
 
 ```aspx-cs
 @Html.RequiresJs("~/Js/jquery.js")
@@ -38,9 +38,19 @@ Support for chaining calls to any CDF HtmlHelper method
 	 .RequiresJs("~/Js/myLib.js")
 ```
 
+##### Rendering CSS/JavaScript in your page
+
+```aspx-cs
+@Html.RenderJsHere()
+```
+
+```aspx-cs
+@Html.RenderCssHere()
+```
+
 ## Webforms
 
-Make your page/control dependent on any CSS/JavaScript file:
+##### Make your page/control dependent on any CSS/JavaScript file
 
 ```aspx-cs
 <CD:CssInclude runat="server" FilePath="~/CSS/ColorScheme.css" /> 
@@ -50,7 +60,7 @@ Make your page/control dependent on any CSS/JavaScript file:
 <CD:JsInclude runat="server" FilePath="~/Js/jquery.js" />
 ```
 
-Make your page/control dependent on an entire CSS/JavaScript folder:
+##### Make your page/control dependent on an entire CSS/JavaScript folder
 
 ```aspx-cs
 <CD:CssFolderInclude runat="server" FolderVirtualPath="~/Css/Widgets/" /> 
@@ -60,7 +70,7 @@ Make your page/control dependent on an entire CSS/JavaScript folder:
 <CD:JsFolderInclude runat="server" FolderVirtualPath="~/Js/Controls/" />
 ```
 
-Make your composite controls dependent on any CSS/JavaScript file:
+##### Make your composite controls dependent on any CSS/JavaScript file:
 
 ```c#
 [ClientDependency(ClientDependencyType.Css, "~/Css/CustomControl.css")] 
@@ -71,6 +81,28 @@ public class MyControl : Control { ... }
 [ClientDependency(ClientDependencyType.JavaScript, "~/Js/MyControl.js")] 
 public class MyControl : Control { ... }
 ```
+
+##### Rendering CSS/JavaScript in your page
+
+You need to have a loader on your page:
+
+```aspx-cs
+<CD:ClientDependencyLoader runat="server" id="Loader" />
+```
+
+Then you'll need to define a place holder for where you want the JavaScript and CSS rendered 
+
+```aspx-cs
+<%--This will ensure the CSS is rendered at the location of this placeholder--%>
+<asp:PlaceHolder runat="server" ID="CssPlaceHolder"></asp:PlaceHolder>
+```
+
+```aspx-cs
+<%--This will ensure the JS is rendered at the location of this placeholder--%>
+<asp:PlaceHolder runat="server" ID="JavaScriptPlaceHolder"></asp:PlaceHolder>
+```
+
+***NOTE**: the Ids of the controls must be how they are defined above, otherwise you can change the expected ids in the CDF configuration. Also in Webforms there are various providers that allow you to change the behavior of the ClientDependencyLoader but the PlaceHolderProvider is the default and is recommended.*
 
 ## Pre-defined bundles
 
@@ -98,7 +130,7 @@ public class MyApplication : HttpApplication
 }
 ```
 
-Referencing a bundle in **MVC**
+##### Referencing a bundle in MVC
 
 ```aspx-cs
 @Html.RequiresCssBundle("MyControl")
@@ -108,6 +140,6 @@ Referencing a bundle in **MVC**
 @Html.RequiresJsBundle("JQuery")
 ```
 
-Referencing a bundle in **Webforms**
+##### Referencing a bundle in Webforms
 
 *Coming soon...*
