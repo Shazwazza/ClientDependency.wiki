@@ -3,7 +3,7 @@
 [Quick Start](#quick-start)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundle](#pre-defined-bundles)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundles](#pre-defined-bundles)<br/>
 [Path Aliases](wiki/Paths)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 
 <a name="quick-start"></a>
