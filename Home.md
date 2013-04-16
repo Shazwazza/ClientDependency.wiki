@@ -17,6 +17,14 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 	PM> Install-Package ClientDependency-Mvc
 
+
+<a name="debugging"></a>
+## Debugging
+
+When you're creating a website, you don't want CDF to be combining, caching & compressing all of your files because you need to be able to debug your JavaScript and CSS in the browser so it is important to note that setting `<compilation debug="true">` will disable all combining, caching, compressing, rogue script detection, etc... !!
+
+When you deploy your website or want to test the composite files created with CDF you need to change this to `<compilation debug="false">`
+
 <a name="mvc"></a>
 ## MVC
 
