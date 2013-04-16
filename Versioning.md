@@ -2,7 +2,7 @@
 
 # Versioning dependencies
 
-You'll notice in the [CDF configuration](wiki/Configuration) that the only mandatory config attribute is the `version`. 
+You'll notice in the [CDF configuration](Configuration) that the only mandatory config attribute is the `version`. 
 
 The version number does the following:
 
