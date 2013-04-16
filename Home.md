@@ -1,9 +1,9 @@
 ![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
 
-* [Quick Start](#quick-start)
-	* [MVC](#mvc)
-	* [Webforms](#webforms)
-	* [Pre-defined bundle](#pre-defined-bundles)
+* [Quick Start][]
+	* [MVC][]
+	* [Webforms][]
+	* [Pre-defined bundle][]
 * [Path Aliases](paths.md)
 
 # Quick start
