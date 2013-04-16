@@ -22,7 +22,7 @@ You can also define path aliases when you render the JS/CSS.
     new BasicPath("ControlStyles", "~/Css/Controls"))
 ```
 
-***NOTE**: You can add as many paths as you like to the RenderJsHere and RenderCssHere methods.*
+*NOTE: You can add as many paths as you like to the RenderJsHere and RenderCssHere methods.*
 
 ### Webforms
 
@@ -43,8 +43,8 @@ Its super easy to use path aliases, you just need to specify the alias to use wh
 
 ```aspx-cs
 @{
-	Html.RequiresCss("Content.css", "ControlStyles")
-		.RequiresJs("JQuery", "jquery.js");
+Html.RequiresCss("Content.css", "ControlStyles")
+	.RequiresJs("JQuery", "jquery.js");
 }
 
 ```
