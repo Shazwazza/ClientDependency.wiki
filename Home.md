@@ -73,3 +73,41 @@ public class MyControl : Control { ... }
 ```
 
 ## Pre-defined bundles
+
+Creating a pre-defined bundle on application startup. This example creates a bundle in the global.asax:
+
+```c#
+public class MyApplication : HttpApplication
+{
+    protected void Application_Start()
+    {        
+        CreateBundles();
+    }
+
+	public static void CreateBundles()
+    {
+        BundleManager.CreateCssBundle("MyControl", 
+            new CssFile("~/Css/Controls/MyControl/css1.css"),
+            new CssFile("~/Css/Controls/MyControl/css2.css"),
+            new CssFile("~/Css/Controls/MyControl/css3.css"));
+
+		BundleManager.CreateCssBundle("JQuery", 
+            new CssFile("~/Js/jquery.js"),
+            new CssFile("~/Js/jquery.validation.js"));
+    }
+}
+```
+
+Referencing a bundle in **MVC**
+
+```aspx-cs
+@Html.RequiresCssBundle("MyControl")
+```
+
+```aspx-cs
+@Html.RequiresJsBundle("JQuery")
+```
+
+Referencing a bundle in **Webforms**
+
+*Coming soon...*
