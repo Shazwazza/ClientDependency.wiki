@@ -4,7 +4,7 @@
 	* [MVC](#mvc)
 	* [Webforms](#webforms)
 	* [Pre-defined bundle](#pre-defined-bundles)
-* [Path Aliases](Paths.md)
+* [Path Aliases](Paths)
 
 # Quick start
 
