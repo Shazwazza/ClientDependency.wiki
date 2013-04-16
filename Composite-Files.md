@@ -1,15 +1,32 @@
 ![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
 
-# Versioning dependencies
+# What is a 'Composite File'?
 
-You'll notice in the [CDF configuration](Configuration) that the only mandatory config attribute is the `version`. 
+A composite file is the result of combining, compressing and minifying files. Essentially it refers to a single file/resource created out of many individual files.
 
-The version number does the following:
+## Debugging
 
-* Appends a version number as a query string to each JavaScript/CSS file request when in debug mode. 
-	* This is useful for new web application deployments as it will force all browsers to request an un-cached file. This solves the issue of having to clear your browser cache  (or getting your clients to clear their cache)
-* When not in debug mode, forces the system to create newly versioned composite files. This refreshes the server output cache. This also solves the problem with browser cache as well.
+Debuggin JS/CSS with composite files enabled is not very nice so when debugging/developing, ensure that this section is set to true in your web.config: `<compilation debug="true">`. This will ensure taht no combination, compression or minification will take place.
 
-When you deploy a new version of your site to your staging/live environment it is hightly recommended to increment this version number to ensure that the server and browser cache is cleared. Generally if you have a build server/continuous integration, this is easily accomplished in the build process.
+## How does it work ?
 
-*Coming soon... Auto versioning based on detected changes.*
+When the site is deployed with `<compilation debug="false">` then composite files will be enabled (so long as they are also enabled in the [CDF configuration](Configuration). By default the composite file URL will be handled using the OOTB *DependencyHandler.axd* (though this is configurable if you want to change it).
+
+By enabling composite files, page peformance is drammatically improved. For example, if you have 20 JavaScript files and 10 CSS files that need to be rendered in one page, this means that the browser is making 30 seperate requests. Since most browsers have a maximum number of concurrent request that can be processed, the time to load a page is increased. With ClientDependency, the number of requests for JavaScript and CSS files is reduced to 2 (generally), one for JavaScript and one for CSS.
+
+Example, when composite files are enabled the rendered HTML for CSS might look like:
+
+```html
+<link href="/VirtualFolderTest/DependencyHandler.axd/88b85066c09ae076e7eea19116dca549/111/css" type="text/css" rel="stylesheet"/>
+
+```
+
+When they are disabled during development, the result might look like:
+
+```html
+<link href="/Css/Content.css?cdv=111" type="text/css" rel="stylesheet"/>
+<link href="/Css/ColorScheme.css?cdv=111" type="text/css" rel="stylesheet"/>
+<link href="/Css/Site.css?cdv=111" type="text/css" rel="stylesheet"/>
+<link href="/Css/Controls.css?cdv=111" type="text/css" rel="stylesheet"/>
+<link href="/Css/CustomControl.css?cdv=111" type="text/css" rel="stylesheet"/>
+```
