@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundle](#pre-defined-bundles)<br/>
-[Path Aliases](Paths)<br/>
+[Path Aliases](Paths)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 
 <a name="quick-start"></a>
 # Quick start
@@ -56,7 +56,7 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 @Html.RenderCssHere()
 ```
 
-<a name="web-forms"></a>
+<a name="webforms"></a>
 ## Webforms
 
 ##### Make your page/control dependent on any CSS/JavaScript file
