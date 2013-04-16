@@ -1,5 +1,7 @@
 ![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
 
+#### Table of contents
+
 [Quick Start](#quick-start)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
