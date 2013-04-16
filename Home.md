@@ -1,12 +1,12 @@
 ![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
 
-* [Quick Start](#quick-start)
-	* [MVC](#mvc)
-	* [Webforms](#webforms)
-	* [Pre-defined bundle](#pre-defined-bundles)
-* [Path Aliases](Paths)
+[Quick Start](#quick-start)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundle](#pre-defined-bundles)<br/>
+[Path Aliases](Paths)<br/>
 
-<a name="quick-start"/>
+<a name="quick-start"></a>
 # Quick start
 
 To get started quickly, install CDF via Nuget. If you are using MVC be sure to install the MVC package as well.
@@ -15,6 +15,7 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 	PM> Install-Package ClientDependency-Mvc
 
+<a name="mvc"></a>
 ## MVC
 
 ##### Make your view dependent on any CSS/JavaScript file
@@ -55,6 +56,7 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 @Html.RenderCssHere()
 ```
 
+<a name="web-forms"></a>
 ## Webforms
 
 ##### Make your page/control dependent on any CSS/JavaScript file
@@ -111,6 +113,7 @@ Then you'll need to define a place holder for where you want the JavaScript and 
 
 ***NOTE**: the Ids of the controls must be how they are defined above, otherwise you can change the expected ids in the CDF configuration. Also in Webforms there are various providers that allow you to change the behavior of the ClientDependencyLoader but the PlaceHolderProvider is the default and is recommended.*
 
+<a name="pre-defined-bundles"></a>
 ## Pre-defined bundles
 
 Creating a pre-defined bundle on application startup. This example creates a bundle in the global.asax:
