@@ -42,21 +42,21 @@ When you deploy your website or want to test the composite files created with CD
 ##### Make your view dependent on any CSS/JavaScript file
 
 ```aspx-cs
-@{Html.RequiresCss("~/Css/ColorScheme.css")}
+@{Html.RequiresCss("~/Css/ColorScheme.css");}
 ```
 
 ```aspx-cs
-@{Html.RequiresJs("~/Js/jquery.js")}
+@{Html.RequiresJs("~/Js/jquery.js");}
 ```
 
 ##### Make your view dependent on an entire CSS/JavaScript folder
 
 ```aspx-cs
-@{Html.RequiresCssFolder("~/Css/Widgets/")}
+@{Html.RequiresCssFolder("~/Css/Widgets/");}
 ```
 
 ```aspx-cs
-@{Html.RequiresJsFolder("~/Js/Controls/")}
+@{Html.RequiresJsFolder("~/Js/Controls/");}
 ```
 
 ##### Support for chaining calls to any CDF HtmlHelper method
@@ -65,7 +65,7 @@ When you deploy your website or want to test the composite files created with CD
 @{
 Html.RequiresJs("~/Js/jquery.js")
 	 .RequiresJs("~/Js/jquery.validation.js")
-	 .RequiresJs("~/Js/myLib.js")
+	 .RequiresJs("~/Js/myLib.js");
 }
 ```
 
@@ -166,11 +166,11 @@ public class MyApplication : HttpApplication
 ##### Referencing a bundle in MVC
 
 ```aspx-cs
-@{Html.RequiresCssBundle("MyControl")}
+@{Html.RequiresCssBundle("MyControl");}
 ```
 
 ```aspx-cs
-@{Html.RequiresJsBundle("JQuery")}
+@{Html.RequiresJsBundle("JQuery");}
 ```
 
 ##### Referencing a bundle in Webforms
