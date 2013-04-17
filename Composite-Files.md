@@ -31,6 +31,34 @@ When they are disabled during development, the result might look like:
 <link href="/Css/CustomControl.css?cdv=111" type="text/css" rel="stylesheet"/>
 ```
 
+## URL Types
+
+When the CDF combines,compresses & minifies your files, it creates a URL for the new composite file. The framework supports 3 different styles of URLs, each with its own benefits. You can change the URL style by modifying your config in the config attribute `urlType`: 
+	
+	<add name="CompositeFileProcessor" urlType="MappedId" />
+
+The valid values for `urlType` is `Base64QueryStrings`, `Base64Paths`, `MappedId`. The default is `MappedId`.
+
+##### Mapped id (nice urls)
+* This is the default. It works by creating a map of the required dependencies on the server before rendering out the html request. The map creates a key which acts as a reference to all of the required dependencies
+* Pros: Much nicer short urls, each URL can contain an unlimited number of paths, no need to set a max url property or worry about query string lengths
+* Cons: Not been tested with CDN origin pull, for load balanced environments will require a database file map provider
+* Example: /DependencyHandler.axd/a81e571a8b49102634ad102bc5f1ef40/58/js
+
+##### Base64 with query strings
+* Paths of your CSS and JavaScript converted into base64 strings to be read back out on the server. Uses query strings to depict the dependencies, version and type
+* Pros: the max URL length is only limited by IE's max query string length (CDF takes care of this by 'staggering' the tag output so it doesn't exceed this limit), easy to create and parse, contains all path information in the request which can be used in load balanced & replicated environments
+* Cons: the URLs are 'ugly' and long if you care about that kind of thing, some proxies like to strip out or modify query strings from request which in some very rare cases have caused issues, doesn't work with origin pull CDNs like Cloud Front because they don't support query strings, dependencies need to be split depending on the max query string length as there is only so much data you can fit into a URL
+* Example:  /DependencyHandler.axd?s=L0Nzcy9DdXN0b21Db250cm9sLmNzczsvQ3NzL0NvbnRlbnQuY3NzOy9Dc3MvQ29udHJvbHMuY3NzOy9Dc3MvQ29sb3JTY2hlbWUuY3NzOy9Dc3MvU2l0ZS5jc3M7&t=Css&cdv=58
+
+##### Base64 with paths
+* Similar to base64 with query strings in that the CSS and JavaScript paths are converted to base 64 and read back out on the server. The difference is that there are no query strings and instead the URLs are created with base64 paths
+* Pros: slightly nicer than base64 with query strings, works with origin pull CDNs like Cloud Front, easy to create and parse, contains all path information in the request which can be used in load balanced & replicated environments, the max URL length is not restricted by IE's max query string length
+* Cons: The max URL length parameter: `maxUrlLength` needs to be set in the web.config to support long URLs, the URLs are still quite long, dependencies will need to be split depending on the max url length parameter as there is only so much data you can fit into a URL
+* Example:  /DependencyHandler.axd/L0Nzcy9DdXN0b21Db250cm9sLmNzczsvQ3NzL0NvbnRlbnQuY3NzOy9Dc3MvQ29udHJvbHMuY3NzOy9Dc3MvQ29sb3JTY2hlbWUuY3NzOy9Dc3MvU2l0ZS5jc3M7/58/css
+
+
+
 ## Caching
 
 There are a couple levels of caching in CDF for best performance:
