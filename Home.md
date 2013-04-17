@@ -11,6 +11,8 @@
 [Configuration](wiki/Configuration)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Versioning](wiki/Versioning)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Composite Files](wiki/Composite-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Html tag attributes](wiki/Html-Attributes)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Forced providers](wiki/Forced-Providers)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [More on webforms](wiki/Webforms)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Rogue Files](wiki/Rogue-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 
