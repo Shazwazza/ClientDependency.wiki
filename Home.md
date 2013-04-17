@@ -166,11 +166,11 @@ public class MyApplication : HttpApplication
 ##### Referencing a bundle in MVC
 
 ```aspx-cs
-@Html.RequiresCssBundle("MyControl")
+@{Html.RequiresCssBundle("MyControl")}
 ```
 
 ```aspx-cs
-@Html.RequiresJsBundle("JQuery")
+@{Html.RequiresJsBundle("JQuery")}
 ```
 
 ##### Referencing a bundle in Webforms
