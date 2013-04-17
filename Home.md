@@ -9,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundles](#pre-defined-bundles)<br/>
 [Path Aliases](wiki/Paths)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Configuration](wiki/Configuration)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Prioritizing](wiki/Priorities)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Versioning](wiki/Versioning)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Composite Files](wiki/Composite-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Html tag attributes](wiki/Html-Attributes)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
