@@ -7,3 +7,7 @@ Normally when using CDF you would register all of your dependencies using the CD
 * The term 'Rogue' files describes any JS or CSS file registered in the raw html markup using `script` or `link` tags instead of being registered in with the CDF.
 * Though CDF will ensure that these are compressed/minified (if you enable it in the [configuration](Configuration)), it is not a recommended practice because these files cannot be combined and therefore there will be more http requests. It is recommended to register your dependencies property with CDF.
 * Enabling and disabling this functionality is done in the configuration section: `rogueFileCompression` by defining for which paths and extensions to perform the replacements.
+
+# Requirements
+
+In order for Rogue file detection to work, you *must* have the CDF HttpModule registered in your web.config *(see [Configuration](Configuration) for details)*
