@@ -11,6 +11,8 @@
 [Configuration](wiki/Configuration)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Versioning](wiki/Versioning)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Composite Files](wiki/Composite-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Rogue Files](wiki/Rogue-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+
 
 <a name="quick-start"></a>
 # Quick start
