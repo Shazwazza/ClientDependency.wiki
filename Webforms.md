@@ -4,6 +4,12 @@
 
 Make sure that you have seen the [Quick Start](https://github.com/Shandem/ClientDependency/wiki) guide as it explains the 3 basic concepts of registering dependencies using Webforms.
 
+When using Webforms you will have to ensure that the CDF namespace is imported in your pages or in your web.config. Example page import:
+
+```aspx-cs
+<%@ Register Namespace="ClientDependency.Core.Controls" Assembly="ClientDependency.Core" TagPrefix="CD" %>
+```
+
 ## The ClientDependencyLoader control
 
 Webforms requires that you have declared a `ClientDependencyLoader` on your master page in order to render out your dependencies. The `ClientDependencyLoader` is similar to ASP.Net's ScriptManager in that only one can exist on a page or during a request. [To see how to register path aliases with your ClientDependencyLoader click here](Paths).
