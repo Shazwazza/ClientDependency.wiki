@@ -57,7 +57,7 @@ At a minimum you need to register:
 The below xml shows all of the configuration options that can be set. None of the options are required, if any are ommitted then the defaults will be used.
 
 ```xml
-<clientDependency version="76" fileDependencyExtensions=".js,.css"  allowOnlyFipsAlgorithms="false">
+<clientDependency version="76" fileDependencyExtensions=".js,.css">
   <!-- 
     This section is used for Web Forms only, the enableCompositeFiles="true" is optional and by default is set to true.
     The PlaceHolderProvider is set to default, the javascriptPlaceHolderId, cssPlaceHolderId attributes are optional and default to what is listed below. If using
