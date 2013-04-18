@@ -86,7 +86,7 @@ means that the system is going to save the output of the compressed/combined/min
 to disk so that on any subsequent request (when output cache expires) that these files don't have
 to be recreated again and will be based on the persisted file on disk. This saves on processing time.
 -->
-  <compositeFiles defaultFileProcessingProvider="CompositeFileProcessor" compositeFileHandlerPath="~/DependencyHandler.axd">
+  <compositeFiles defaultFileProcessingProvider="CompositeFileProcessor" defaultFileMapProvider="XmlFileMap" compositeFileHandlerPath="~/DependencyHandler.axd">
     <!--
     File processing providers perform the file combination, compression and storage.
     Generally there would be no reason to replace.
