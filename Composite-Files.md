@@ -1,13 +1,24 @@
 ![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
 
-# What is a 'Composite File'?
+#### Table of contents
+[What is a 'Composite File' ?](#what-is)<br/>
+[Debugging](#debugging)<br/>
+[How does it work ?](#how)<br/>
+[Composite groups](#groups)<br/>
+[Url types](#url-types)<br/>
+[Caching](#caching)<br/>
+
+<a name="what-is"></a>
+## What is a 'Composite File'?
 
 A composite file is the result of combining, compressing and minifying files. Essentially it refers to a single file/resource created out of many individual files.
 
+<a name="debugging"></a>
 ## Debugging
 
 Debugging JS/CSS with composite files enabled is not very nice so when debugging/developing, ensure that this section is set to true in your web.config: `<compilation debug="true">`. This will ensure taht no combination, compression or minification will take place.
 
+<a name="how"></a>
 ## How does it work ?
 
 When the site is deployed with `<compilation debug="false">` then composite files will be enabled (so long as they are also enabled in the [CDF configuration](Configuration). By default the composite file URL will be handled using the OOTB *DependencyHandler.axd* (though this is configurable if you want to change it).
@@ -31,6 +42,12 @@ When they are disabled during development, the result might look like:
 <link href="/Css/CustomControl.css?cdv=111" type="text/css" rel="stylesheet"/>
 ```
 
+<a name="groups"></a>
+## Composite Groups
+
+*Documentation coming soon!*
+
+<a name="url-types"></a>
 ## URL Types
 
 When the CDF combines,compresses & minifies your files, it creates a URL for the new composite file. The framework supports 3 different styles of URLs, each with its own benefits. You can change the URL style by modifying your config in the config attribute `urlType`: 
@@ -57,8 +74,7 @@ The valid values for `urlType` is `Base64QueryStrings`, `Base64Paths`, `MappedId
 * Cons: The max URL length parameter: `maxUrlLength` needs to be set in the web.config to support long URLs, the URLs are still quite long, dependencies will need to be split depending on the max url length parameter as there is only so much data you can fit into a URL
 * Example:  /DependencyHandler.axd/L0Nzcy9DdXN0b21Db250cm9sLmNzczsvQ3NzL0NvbnRlbnQuY3NzOy9Dc3MvQ29udHJvbHMuY3NzOy9Dc3MvQ29sb3JTY2hlbWUuY3NzOy9Dc3MvU2l0ZS5jc3M7/58/css
 
-
-
+<a name="caching"></a>
 ## Caching
 
 There are a couple levels of caching in CDF for best performance:

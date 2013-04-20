@@ -8,16 +8,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[MVC](#mvc)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Webforms](#webforms)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Pre-defined bundles](#pre-defined-bundles)<br/>
-[Path Aliases](wiki/Paths)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Path aliases](wiki/Paths)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Configuration](wiki/Configuration)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Prioritizing](wiki/Priorities)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Versioning](wiki/Versioning)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
-[Composite Files](wiki/Composite-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Composite files, debugging, urls & grouping ](wiki/Composite-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Html tag attributes](wiki/Html-Attributes)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 [Forced providers](wiki/Forced-Providers)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
-[More on MVC](wiki/Mvc)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
-[More on Webforms](wiki/Webforms)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
-[Rogue Files](wiki/Rogue-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[More on MVC - setup & runtime registration](wiki/Mvc)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[More on Webforms & runtime registration](wiki/Webforms)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
+[Rogue Files - script/link tag detection](wiki/Rogue-Files)&nbsp;<span class="mini-icon mini-icon-link"></span><br/>
 
 <a name="overview"></a>
 # Overview
