@@ -57,7 +57,7 @@ At a minimum you need to register:
 The below xml shows all of the configuration options that can be set. None of the options are required, if any are ommitted then the defaults will be used.
 
 ```xml
-<clientDependency version="76" fileDependencyExtensions=".js,.css"  allowOnlyFipsAlgorithms="false">
+<clientDependency version="76" fileDependencyExtensions=".js,.css">
   <!-- 
     This section is used for Web Forms only, the enableCompositeFiles="true" is optional and by default is set to true.
     The PlaceHolderProvider is set to default, the javascriptPlaceHolderId, cssPlaceHolderId attributes are optional and default to what is listed below. If using
@@ -86,7 +86,7 @@ means that the system is going to save the output of the compressed/combined/min
 to disk so that on any subsequent request (when output cache expires) that these files don't have
 to be recreated again and will be based on the persisted file on disk. This saves on processing time.
 -->
-  <compositeFiles defaultFileProcessingProvider="CompositeFileProcessor" compositeFileHandlerPath="~/DependencyHandler.axd">
+  <compositeFiles defaultFileProcessingProvider="CompositeFileProcessor" defaultFileMapProvider="XmlFileMap" compositeFileHandlerPath="~/DependencyHandler.axd">
     <!--
     File processing providers perform the file combination, compression and storage.
     Generally there would be no reason to replace.
