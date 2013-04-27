@@ -87,6 +87,23 @@ Html.RequiresJs("~/Js/jquery.js")
 <a name="webforms"></a>
 ## Webforms
 
+##### Make your page/control dependent by using normal html markup
+
+One of th easiest ways to get up and running with CDF with Webforms is to just wrap your normal css/javascript html declarations in the HtmlInclude control:
+
+```aspx-cs
+<CD:HtmlInclude runat="server">
+	
+	<link type='text/css' href='/css/site.css'></script>
+	<link type='text/css' href='/css/controls.css'></script>
+
+	<script type='text/javascript' src='/js/jquery.js'></script>
+	<script type='text/javascript' src='/js/jquery.ui.js'></script>
+	<script type='text/javascript' src='/js/myjsfile.js'></script>
+
+</CD:HtmlInclude>
+```
+
 ##### Make your page/control dependent on any CSS/JavaScript file
 
 ```aspx-cs
