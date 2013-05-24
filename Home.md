@@ -87,6 +87,10 @@ Html.RequiresJs("~/Js/jquery.js")
 <a name="webforms"></a>
 ## Webforms
 
+In webforms, you'll need to register a control prefix on your webforms page:
+
+	<%@ Register TagPrefix="CD" Namespace="ClientDependency.Core.Controls" Assembly="ClientDependency.Core" %>
+
 ##### Make your page/control dependent by using normal html markup
 
 One of th easiest ways to get up and running with CDF with Webforms is to just wrap your normal css/javascript html declarations in the HtmlInclude control:
@@ -94,8 +98,8 @@ One of th easiest ways to get up and running with CDF with Webforms is to just w
 ```aspx-cs
 <CD:HtmlInclude runat="server">
 	
-	<link type='text/css' href='/css/site.css'></script>
-	<link type='text/css' href='/css/controls.css'></script>
+	<link type='text/css' href='/css/site.css'/>
+	<link type='text/css' href='/css/controls.css'/>
 
 	<script type='text/javascript' src='/js/jquery.js'></script>
 	<script type='text/javascript' src='/js/jquery.ui.js'></script>
@@ -143,6 +147,8 @@ You need to have a loader on your page:
 ```aspx-cs
 <CD:ClientDependencyLoader runat="server" id="Loader" />
 ```
+
+*NOTE: The loader control should normally be defined in your markup before any other CDF controls are declared.*
 
 Then you'll need to define a place holder for where you want the JavaScript and CSS rendered 
 
