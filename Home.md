@@ -70,7 +70,7 @@ When you deploy your website or want to test the composite files created with CD
 @{
 Html.RequiresJs("~/Js/jquery.js")
 	 .RequiresJs("~/Js/jquery.validation.js")
-	 .RequiresJs("~/Js/myLib.js");
+	 .RequiresJs("~/Js/myCoffeeLib.coffee");
 }
 ```
 
@@ -98,12 +98,12 @@ One of th easiest ways to get up and running with CDF with Webforms is to just w
 ```aspx-cs
 <CD:HtmlInclude runat="server">
 	
-	<link type='text/css' href='/css/site.css'/>
+	<link type='text/css' href='/css/site.less'/>
 	<link type='text/css' href='/css/controls.css'/>
 
 	<script type='text/javascript' src='/js/jquery.js'></script>
 	<script type='text/javascript' src='/js/jquery.ui.js'></script>
-	<script type='text/javascript' src='/js/myjsfile.js'></script>
+	<script type='text/javascript' src='/js/myTypeScript.ts'></script>
 
 </CD:HtmlInclude>
 ```
