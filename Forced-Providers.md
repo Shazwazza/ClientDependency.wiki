@@ -20,6 +20,8 @@ Example in MVC:
 
 ```aspx-cs
 @{Html.RequiresJs(new JavascriptFile("~/Js/SomeLazyLoadScript.js") { ForceProvider = "LazyLoadRenderer" }); }
+
+@Html.Raw(Html.RenderJsHere("LazyLoadRenderer"))
 ```
 
 Example in Webforms:
