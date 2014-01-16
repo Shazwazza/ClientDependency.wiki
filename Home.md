@@ -22,7 +22,7 @@
 <a name="overview"></a>
 # Overview
 
-The [main page](https://github.com/Shandem/ClientDependency#what-is-clientdependency-framework-cdf-) has a breif overview of what CDF is, it's feature set and links to releases
+The [main page](https://github.com/Shandem/ClientDependency#what-is-clientdependency-framework-cdf-) has a breif overview of what CDF is, its feature set and links to releases
 
 <a name="quick-start"></a>
 # Quick start
