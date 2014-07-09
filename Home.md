@@ -1,4 +1,4 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
+![ClientDependency Framework](https://raw.githubusercontent.com/Shandem/ClientDependency/master/ClientDependencyLogo.png)
 
 #### Table of contents
 
@@ -84,6 +84,15 @@ Html.RequiresJs("~/Js/jquery.js")
 @Html.RenderCssHere()
 ```
 
+##### Referencing a bundle in MVC
+
+```aspx-cs
+@{Html.RequiresCssBundle("MyControl");}
+```
+
+```aspx-cs
+@{Html.RequiresJsBundle("JQuery");}
+```
 <a name="webforms"></a>
 ## Webforms
 
@@ -190,17 +199,3 @@ public class MyApplication : HttpApplication
     }
 }
 ```
-
-##### Referencing a bundle in MVC
-
-```aspx-cs
-@{Html.RequiresCssBundle("MyControl");}
-```
-
-```aspx-cs
-@{Html.RequiresJsBundle("JQuery");}
-```
-
-##### Referencing a bundle in Webforms
-
-*Coming soon...*
