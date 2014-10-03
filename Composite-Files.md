@@ -16,7 +16,7 @@ A composite file is the result of combining, compressing and minifying files. Es
 <a name="debugging"></a>
 ## Debugging
 
-Debugging JS/CSS with composite files enabled is not very nice so when debugging/developing, ensure that this section is set to true in your web.config: `<compilation debug="true">`. This will ensure taht no combination, compression or minification will take place.
+Debugging JS/CSS with composite files enabled is not very nice so when debugging/developing, ensure that this section is set to true in your web.config: `<compilation debug="true">`. This will ensure that no combination, compression or minification will take place.
 
 <a name="how"></a>
 ## How does it work ?
