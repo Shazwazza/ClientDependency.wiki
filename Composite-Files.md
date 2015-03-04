@@ -59,7 +59,7 @@ The valid values for `urlType` is `Base64QueryStrings`, `Base64Paths`, `MappedId
 ##### Mapped id (nice urls)
 * This is the default. It works by creating a map of the required dependencies on the server before rendering out the html request. The map creates a key which acts as a reference to all of the required dependencies
 * Pros: Much nicer short urls, each URL can contain an unlimited number of paths, no need to set a max url property or worry about query string lengths
-* Cons: Not been tested with CDN origin pull, for load balanced environments will require a database file map provider
+* Cons: Not been tested with CDN origin pull, will not work in load balanced environments
 * Example: /DependencyHandler.axd/a81e571a8b49102634ad102bc5f1ef40/58/js
 
 ##### Base64 with query strings
