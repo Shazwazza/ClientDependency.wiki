@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # Versioning dependencies
 
 You'll notice in the [CDF configuration](Configuration) that the only mandatory config attribute is the `version`. 
