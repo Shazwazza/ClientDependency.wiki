@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # Prioritizing dependencies
 
 There will be cases where you will need some dependencies to be rendered before others. CDF supports this by specifying an integer on any of your dependencies and the output will be ordered accordingly.
