@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # Webforms specific docs
 
 Make sure that you have seen the [Quick Start](https://github.com/Shandem/ClientDependency/wiki) guide as it explains the 3 basic concepts of registering dependencies using Webforms.
