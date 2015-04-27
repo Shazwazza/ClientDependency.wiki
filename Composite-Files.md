@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 #### Table of contents
 [What is a 'Composite File' ?](#what-is)<br/>
 [Debugging](#debugging)<br/>
