@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # Rendering certain dependencies with different providers
 
 In the [config](Configuration) you will notice that there are a few differnet providers. CDF allows you to render certain dependencies with different providers. By default all dependencies will be rendered with the default providers configured.
