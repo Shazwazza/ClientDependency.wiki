@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # What is a 'Rogue File'?
 
 Normally when using CDF you would register all of your dependencies using the CDF framework. However if you have a legacy project and simply have standard html `<link>` and `<script>` tags in your HTML (*Rogue Files*), CDF will automatically be able to detect these in the outputted html from ASP.Net and replace them with a compressed version!
