@@ -1,5 +1,3 @@
-![ClientDependency Framework](http://shazwazza.com/Content/Downloads/ClientDependencyLogo.png)
-
 # CDF Configuration
 
 CDF has many configuration option if you need to custom how it works. By default our Nuget package ships with the minimal configuration which assigns the default behavior for all elements.
