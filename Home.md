@@ -193,9 +193,9 @@ public class MyApplication : HttpApplication
             new CssFile("~/Css/Controls/MyControl/css2.css"),
             new CssFile("~/Css/Controls/MyControl/css3.css"));
 
-		BundleManager.CreateCssBundle("JQuery", 
-            new CssFile("~/Js/jquery.js"),
-            new CssFile("~/Js/jquery.validation.js"));
+		BundleManager.CreateJsBundle("JQuery", 
+            new JavascriptFile("~/Js/jquery.js"),
+            new JavascriptFile("~/Js/jquery.validation.js"));
     }
 }
 ```
