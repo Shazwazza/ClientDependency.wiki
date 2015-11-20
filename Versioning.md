@@ -9,5 +9,3 @@ The version number does the following:
 * When not in debug mode, forces the system to create newly versioned composite files. This refreshes the server output cache. This also solves the problem with browser cache as well.
 
 When you deploy a new version of your site to your staging/live environment it is hightly recommended to increment this version number to ensure that the server and browser cache is cleared. Generally if you have a build server/continuous integration, this is easily accomplished in the build process.
-
-*Coming soon... Auto versioning based on detected changes.*
