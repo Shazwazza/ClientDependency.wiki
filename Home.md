@@ -31,6 +31,10 @@ To get started quickly, install CDF via Nuget. If you are using MVC be sure to i
 
 	PM> Install-Package ClientDependency
 
+	PM> Install-Package ClientDependency-Mvc5
+
+or if you are using an old version of MVC:
+
 	PM> Install-Package ClientDependency-Mvc
 
 
