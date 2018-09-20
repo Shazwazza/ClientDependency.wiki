@@ -111,8 +111,8 @@ One of th easiest ways to get up and running with CDF with Webforms is to just w
 ```aspx-cs
 <CD:HtmlInclude runat="server">
 	
-	<link type='text/css' href='/css/site.less'/>
-	<link type='text/css' href='/css/controls.css'/>
+	<link rel='stylesheet' href='/css/site.less'/>
+	<link rel='stylesheet' href='/css/controls.css'/>
 
 	<script type='text/javascript' src='/js/jquery.js'></script>
 	<script type='text/javascript' src='/js/jquery.ui.js'></script>
