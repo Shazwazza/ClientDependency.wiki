@@ -10,7 +10,7 @@ You can  also create your own providers if you have a specific, currently un-sup
 
 ## Why do I want this?
 
-In some cases you might want your `script` or `link` tags to be rendered differently or in different locatoins on the page. In either of these cases you can force certain dependencies to render with the non-default provider.
+In some cases you might want your `script` or `link` tags to be rendered differently or in different locations on the page. In either of these cases you can force certain dependencies to render with the non-default provider.
 
 One example is if you wanted to render a specific JavaScript file with the OOTB lazy load provider which will asynchronously go and fetch the JavaScript file from the server and load it into the DOM. 
 
